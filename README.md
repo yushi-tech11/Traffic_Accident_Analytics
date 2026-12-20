@@ -115,7 +115,7 @@ Dashboard Screenshots
 
 2. State-wise Analysis
 
-![State-wise Analysis](dashboard/screenshots/State_Wise_Analysis.png)
+![State-wise Analysis](dashboard/screenshots/State_wise_Analysis.png)
 
 3. Road Safety Analysis
 
