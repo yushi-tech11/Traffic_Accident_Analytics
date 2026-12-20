@@ -123,3 +123,4 @@ Dashboard Screenshots
 3. Road Safety Analysis
 
 ![Road Safety Analysis](dashboard/screenshots/Road_Safety_Analysis.png)
+
