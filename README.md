@@ -1,5 +1,8 @@
 # Traffic_Accident_Analytics
-India Traffic Accident Analysis using SQL and Power BI
+India Traffic Accident Analysis using SQL and Power BI 
+
+## Power BI Dashboard
+[Download Power BI Dashboard (.pbix)](https://github.com/yushi-tech11/Traffic_Accident_Analytics/blob/main/dashboard/Traffic_Accident_Analytics.pbix)
 
 Project Overview
 
