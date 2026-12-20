@@ -124,3 +124,11 @@ Dashboard Screenshots
 
 ![Road Safety Analysis](dashboard/screenshots/Road_Safety_Analysis.png)
 
+👩‍💻 Author
+
+Ayushi
+
+GitHub: "yushi-tech11" (https://github.com/yushi-tech11)
+
+Built as a hands-on data analytics project using SQL, MySQL, and Power BI. 
+
